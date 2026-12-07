@@ -435,4 +435,4 @@ A short 2–3 minute demonstration recording can also be added here.
 
 ## License
 
-This project was developed by Saksham Gupta 
+This project was developed by Nikhil Kumar Yadav
