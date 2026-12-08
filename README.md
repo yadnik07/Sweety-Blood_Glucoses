@@ -433,6 +433,11 @@ A short 2–3 minute demonstration recording can also be added here.
 - Add optional reminders for patients who miss daily readings.
 - Improve accessibility and mobile responsiveness.
 
+
+##Try the Live Application:
+https://sweety-blood-glucoses.netlify.app/register
+
+
 ## License
 
 This project was developed by Nikhil Kumar Yadav
