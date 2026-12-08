@@ -435,7 +435,7 @@ A short 2–3 minute demonstration recording can also be added here.
 
 
 ##Try the Live Application:
-https://sweety-blood-glucoses.netlify.app/register
+https://sweety-blood-glucoses.netlify.app
 
 
 ## License
